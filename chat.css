@@ -1,0 +1,176 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+body{
+    background: linear-gradient(to bottom, #ffd6d6, #fff0f0);
+}
+
+.container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    min-height: 100vh;
+
+    padding: 20px;
+}
+
+.conversas{
+    display: flex;
+    flex-direction: column;
+
+    width: 100%;
+    max-width: 700px;
+
+    height: 90vh;
+
+    background-color: white;
+
+    border-radius: 25px;
+
+    overflow: hidden;
+
+    box-shadow: 0 5px 20px rgba(0,0,0,0.15);
+}
+
+.conversas h1{
+    text-align: center;
+
+    padding: 20px;
+
+    background-color: lightcoral;
+
+    color: white;
+}
+
+#chat-box{
+    flex: 1;
+
+    padding: 20px;
+
+    overflow-y: auto;
+
+    display: flex;
+    flex-direction: column;
+
+    gap: 15px;
+}
+
+.bot-message{
+    background-color: #ffe4e4;
+
+    padding: 15px;
+
+    border-radius: 15px;
+
+    width: fit-content;
+
+    max-width: 80%;
+}
+
+.user-message{
+    background-color: lightcoral;
+
+    color: white;
+
+    padding: 15px;
+
+    border-radius: 15px;
+
+    width: fit-content;
+
+    max-width: 80%;
+
+    align-self: flex-end;
+}
+
+.chat-input{
+    display: flex;
+
+    gap: 10px;
+
+    padding: 15px;
+
+    border-top: 1px solid #ddd;
+
+    background-color: white;
+}
+
+#mensagem{
+    flex: 1;
+
+    padding: 14px;
+
+    border-radius: 15px;
+
+    border: 1px solid #ccc;
+
+    outline: none;
+
+    font-size: 16px;
+}
+
+.botaoEnviar{
+    padding: 14px 20px;
+
+    border: none;
+
+    border-radius: 15px;
+
+    background-color: lightcoral;
+
+    color: white;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+}
+
+.botaoEnviar:hover{
+    background-color: darkred;
+}
+
+.voltar{
+    position: fixed;
+
+    top: 20px;
+    left: 20px;
+
+    padding: 12px 18px;
+
+    border: none;
+
+    border-radius: 15px;
+
+    background-color: rgba(240, 128, 128, 0.9);
+
+    color: white;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+}
+
+.voltar:hover{
+    background-color: darkred;
+}
+
+@media(max-width: 600px){
+
+    .conversas{
+        height: 95vh;
+    }
+
+    .chat-input{
+        flex-direction: column;
+    }
+
+    .botaoEnviar{
+        width: 100%;
+    }
+
+}
